@@ -1,12 +1,12 @@
 <!DOCTYPE html>
-<html lang="id">
+<html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Koko Firmansyah — Manifest Karier</title>
-<meta name="description" content="Manifest karier Koko Firmansyah — Warehouse Operations Team Leader di PT Bolttech. Logistik & operasional warehouse, inventory control, WMS.">
-<meta property="og:title" content="Koko Firmansyah — Manifest Karier">
-<meta property="og:description" content="Logistik & operasional warehouse. 16 tahun pengalaman dari retail hingga warehouse leadership.">
+<title>Koko Firmansyah — Career Manifest</title>
+<meta name="description" content="Career portfolio of Koko Firmansyah — Warehouse Operations Team Leader at PT Bolttech. Logistics, warehouse operations, inventory control, and WMS.">
+<meta property="og:title" content="Koko Firmansyah — Career Manifest">
+<meta property="og:description" content="Logistics and warehouse operations professional with experience from retail to warehouse leadership.">
 <meta property="og:type" content="website">
 <style>
 *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
@@ -28,8 +28,13 @@ body{font-family:var(--font-sans);background:var(--paper);color:var(--ink);line-
 
 /* Header */
 .manifest-header{background:var(--header);color:#fff;padding:24px 32px;border-bottom:3px solid var(--stamp)}
+.manifest-headline{display:flex;align-items:flex-start;justify-content:space-between;gap:20px}
 .manifest-header h1{font-family:var(--font-mono);font-size:clamp(1.4rem,3vw,2rem);letter-spacing:0.05em;text-transform:uppercase}
 .manifest-header .subtitle{font-family:var(--font-mono);font-size:0.85rem;opacity:0.8;margin-top:4px}
+.language-switch{display:inline-flex;gap:3px;padding:3px;border:1px solid rgba(255,255,255,.38);background:rgba(0,0,0,.12);border-radius:3px;flex:0 0 auto}
+.language-switch button{min-width:44px;min-height:44px;padding:0 9px;border:0;border-radius:2px;background:transparent;color:#d8e0e9;font:700 .7rem var(--font-mono);letter-spacing:.06em;cursor:pointer}
+.language-switch button[aria-pressed="true"]{background:#fff;color:var(--header)}
+.language-switch button:focus-visible{outline:2px solid #fff;outline-offset:2px}
 .manifest-meta{display:flex;flex-wrap:wrap;gap:16px;margin-top:12px;font-family:var(--font-mono);font-size:0.75rem;opacity:0.9}
 .manifest-meta span{display:flex;align-items:center;gap:6px}
 
@@ -166,6 +171,12 @@ body{font-family:var(--font-sans);background:var(--paper);color:var(--ink);line-
   .skills-grid,.contact-grid{grid-template-columns:minmax(0,1fr)}
   .manifest-footer{padding:16px;flex-direction:column}
 }
+@media(max-width:480px){
+  .manifest-headline{gap:10px;align-items:center}
+  .manifest-header h1{font-size:1.25rem;letter-spacing:.035em}
+  .manifest-header .subtitle{font-size:.72rem}
+  .language-switch button{min-width:44px;padding:0 6px}
+}
 </style>
 </head>
 <body>
@@ -173,8 +184,16 @@ body{font-family:var(--font-sans);background:var(--paper);color:var(--ink);line-
 <a href="#main" class="skip-link">Lewati ke konten utama</a>
 
 <header class="manifest-header">
-  <h1>Koko Firmansyah</h1>
-  <div class="subtitle">Logistik & Operasional Warehouse</div>
+  <div class="manifest-headline">
+    <div>
+      <h1>Koko Firmansyah</h1>
+      <div class="subtitle" data-i18n="subtitle">Logistik & Operasional Warehouse</div>
+    </div>
+    <div class="language-switch" role="group" aria-label="Language / Bahasa" id="language-switch">
+      <button type="button" data-lang="en" aria-pressed="true" aria-label="Switch to English">EN</button>
+      <button type="button" data-lang="id" aria-pressed="false" aria-label="Ganti ke Bahasa Indonesia">ID</button>
+    </div>
+  </div>
   <div class="manifest-meta">
     <span>Kab Bogor, Jawa Barat</span>
     <span>|</span>
@@ -335,6 +354,103 @@ body{font-family:var(--font-sans);background:var(--paper);color:var(--ink);line-
 </footer>
 
 <script>
+const translations = {
+  "Lewati ke konten utama":"Skip to main content",
+  "Logistik & Operasional Warehouse":"Logistics & Warehouse Operations",
+  "Language / Bahasa":"Language",
+  "Switch to English":"Ganti ke Bahasa Inggris",
+  "Ganti ke Bahasa Indonesia":"Switch to Indonesian",
+  "Kab Bogor, Jawa Barat":"Bogor Regency, West Java",
+  "Barcode identifikasi":"Identification barcode",
+  "Ringkasan Konsinyen":"Professional Summary",
+  "Profesional berpengalaman di bidang logistik dan operasional warehouse dengan perkembangan karier dari Logistics Officer, Logistics Team Leader, hingga Warehouse Operations Team Leader di PT bolttech. Memiliki keahlian dalam pengelolaan operasional warehouse, inventory control, serta mahir dalam penggunaan Warehouse Management System (WMS) untuk monitoring dan pengelolaan stok. Terbiasa memimpin tim, memastikan kelancaran proses operasional, dan berkoordinasi lintas departemen. Berhasil meraih penghargaan Best Logistics Team Leader pada tahun 2024.":"Experienced logistics and warehouse operations professional with career progression from Logistics Officer and Logistics Team Leader to Warehouse Operations Team Leader at PT bolttech. Skilled in warehouse operations, inventory control, and using Warehouse Management Systems (WMS) to monitor and manage stock. Experienced in leading teams, ensuring smooth operations, and coordinating across departments. Recipient of the Best Logistics Team Leader award in 2024.",
+  "Best Logistics Team Leader 2024":"Best Logistics Team Leader 2024",
+  "Riwayat Jabatan — 9 Entri":"Career History — 9 Roles",
+  "Riwayat jabatan":"Career history",
+  "Riwayat pendidikan":"Education history",
+  "No":"No.","Periode":"Period","Peran":"Role","Perusahaan":"Company","Rincian Aktivitas":"Responsibilities",
+  "Retail; Maintenance store (penjualan dan SDM)":"Retail; store maintenance (sales and human resources)",
+  "Receiving":"Receiving",
+  "Memasok kebutuhan spare part untuk brand HP Service Center Indonesia; Order kebutuhan Service Center kepada vendor; Proses Return Merchandise Authorization (RMA) ke vendor asal":"Supplied spare parts for HP Service Centers in Indonesia; ordered Service Center requirements from vendors; processed Return Merchandise Authorization (RMA) to the original vendor.",
+  "Penerimaan dan pengiriman unit service/produk dari bisnis unit; Koordinasi dengan vendor asuransi":"Received and shipped service units/products from business units; coordinated with insurance vendors.",
+  "Analisa pengajuan cabang berdasarkan prinsip 5C dan ketentuan standar kredit; Konfirmasi data calon debitur melalui telepon; Menghitung scoring kredit sesuai ketetapan perusahaan; Verifikasi data calon debitur dan input ke sistem":"Reviewed branch applications using the 5C principles and credit standards; confirmed prospective borrower details by phone; calculated credit scores according to company policy; verified applicant data and entered it into the system.",
+  "Developer program aplikasi Management Bisnis Unit":"Developed an application for Business Unit Management.",
+  "Menangani administrasi dan dokumentasi aktivitas logistik; Memantau status pengiriman dan memperbarui data operasional; Berkoordinasi dengan pihak internal maupun eksternal terkait kebutuhan logistic":"Managed logistics administration and documentation; tracked shipment status and updated operational data; coordinated logistics needs with internal and external stakeholders.",
+  "Memimpin pelaksanaan aktivitas logistik harian dan memastikan proses berjalan sesuai kebutuhan operasional; Memantau proses distribusi, pengiriman, dan penyelesaian kendala operasional; Melakukan koordinasi dan pembagian tugas dalam tim logistik":"Led daily logistics activities to meet operational needs; monitored distribution and delivery and resolved operational issues; coordinated and assigned work across the logistics team.",
+  "Mengawasi aktivitas operasional warehouse, termasuk receiving, penyimpanan, dan pengeluaran barang; Memastikan akurasi inventory, stock opname, serta pembaruan data pada WMS; Mengkoordinasikan tim warehouse dan berkolaborasi dengan tim terkait untuk mendukung pemenuhan kebutuhan operasional":"Oversaw warehouse operations, including receiving, storage, and dispatch; ensured inventory accuracy, stock counts, and WMS data updates; coordinated the warehouse team and partnered with other teams to meet operational needs.",
+  "Delivered":"Current",
+  "April 2026 – Sekarang":"April 2026 – Present",
+  "April 2020 –":"April 2020 – Present",
+  "June 2022 –":"June 2022 – Present",
+  "Marketing Departement":"Marketing Department",
+  "Warehouse":"Warehouse",
+  "Logistik":"Logistics",
+  "Pendidikan":"Education",
+  "Institusi":"Institution","Konsentrasi":"Location","Keterangan":"Qualification",
+  "STMIK Swadharma Jakarta":"Swadharma School of Informatics and Computer Management, Jakarta",
+  "SMA Negeri 01 Moga":"Moga State Senior High School No. 01",
+  "SMP Negeri 01 Moga":"Moga State Junior High School No. 01",
+  "MI Muhammadyah Moga":"Moga Muhammadiyah Islamic Elementary School",
+  "Pemalang":"Pemalang","S.Kom : S1 Sistem Informasi | IPK: 3.27":"Bachelor of Information Systems | GPA: 3.27",
+  "IPS | Nilai: 41.85":"Social Sciences | Score: 41.85",
+  "Keahlian":"Skills","Hard Skills":"Core Skills","Software & Tools":"Software & Tools",
+  "Warehouse Operations, Inventory Control, Stock Opname, Team Coordination, Logistic Solutions":"Warehouse Operations, Inventory Control, Stocktaking, Team Coordination, Logistics Solutions",
+  "Microsoft Office, WMS System":"Microsoft Office, WMS",
+  "Bahasa":"Languages","Bahasa Indonesia (Aktif), Bahasa Inggris":"Indonesian (Fluent), English",
+  "Sertifikasi & Pelatihan":"Training & Development",
+  "November - Desember 2026 – Humani Santika":"November–December 2026 – Humani Santika",
+  "Kontak":"Contact","Domisili":"Location","Telepon":"Phone","Email":"Email","LinkedIn":"LinkedIn",
+  "Disusun dari data CV · Kab Bogor, Jawa Barat":"Based on CV information · Bogor Regency, West Java",
+  "Kembali ke atas ↑":"Back to top ↑"
+};
+
+function setLanguage(lang){
+  const useEnglish = lang === 'en';
+  document.documentElement.lang = useEnglish ? 'en' : 'id';
+  document.title = useEnglish ? 'Koko Firmansyah — Career Manifest' : 'Koko Firmansyah — Manifest Karier';
+  document.querySelector('meta[name="description"]')?.setAttribute('content', useEnglish
+    ? 'Career portfolio of Koko Firmansyah — Warehouse Operations Team Leader at PT Bolttech. Logistics, warehouse operations, inventory control, and WMS.'
+    : 'Manifest karier Koko Firmansyah — Warehouse Operations Team Leader di PT Bolttech. Logistik & operasional warehouse, inventory control, WMS.');
+  document.querySelector('meta[property="og:title"]')?.setAttribute('content', document.title);
+  document.querySelector('meta[property="og:description"]')?.setAttribute('content', useEnglish
+    ? 'Logistics and warehouse operations professional with experience from retail to warehouse leadership.'
+    : 'Logistik & operasional warehouse. Pengalaman dari retail hingga kepemimpinan warehouse.');
+  document.querySelectorAll('#language-switch button').forEach(button => {
+    button.setAttribute('aria-pressed', String(button.dataset.lang === lang));
+  });
+  const originalText = setLanguage.originalText || (setLanguage.originalText = new WeakMap());
+  const walker = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT);
+  let node;
+  while((node = walker.nextNode())){
+    if(!originalText.has(node)) originalText.set(node, node.nodeValue);
+    const source = originalText.get(node);
+    const key = source.trim();
+    if(key) node.nodeValue = source.replace(key, useEnglish ? (translations[key] || key) : key);
+  }
+  const originalAttrs = setLanguage.originalAttrs || (setLanguage.originalAttrs = new WeakMap());
+  document.querySelectorAll('[data-label]').forEach(cell => {
+    if(!originalAttrs.has(cell)) originalAttrs.set(cell, {});
+    const attrs = originalAttrs.get(cell);
+    if(!('data-label' in attrs)) attrs['data-label'] = cell.getAttribute('data-label');
+    const original = attrs['data-label'];
+    cell.setAttribute('data-label', useEnglish ? (translations[original] || original) : original);
+  });
+  document.querySelectorAll('[aria-label]').forEach(element => {
+    if(!originalAttrs.has(element)) originalAttrs.set(element, {});
+    const attrs = originalAttrs.get(element);
+    if(!('aria-label' in attrs)) attrs['aria-label'] = element.getAttribute('aria-label');
+    const original = attrs['aria-label'];
+    element.setAttribute('aria-label', useEnglish ? (translations[original] || original) : original);
+  });
+  try { localStorage.setItem('portfolio-language', lang); } catch (_) {}
+}
+document.querySelectorAll('#language-switch button').forEach(button => {
+  button.addEventListener('click', () => setLanguage(button.dataset.lang));
+});
+let savedLanguage = 'en';
+try { savedLanguage = localStorage.getItem('portfolio-language') || 'en'; } catch (_) {}
+setLanguage(savedLanguage);
+
 // Smooth scroll to top
 document.querySelector('.manifest-footer a, .manifest-footer span:last-child')?.addEventListener('click', function(e) {
   e.preventDefault();
