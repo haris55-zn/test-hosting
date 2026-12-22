@@ -115,6 +115,57 @@ body{font-family:var(--font-sans);background:var(--paper);color:var(--ink);line-
   html{scroll-behavior:auto}
   .manifest-table tbody tr{transition:none}
 }
+
+/* Mobile: turn wide tables into readable, in-flow cards */
+@media(max-width:640px){
+  .manifest-header{padding:20px 16px}
+  .manifest-meta{gap:8px 10px;overflow-wrap:anywhere}
+  .manifest-meta span{min-width:0;max-width:100%}
+  .barcode{margin:12px 16px;height:28px}
+  .container{width:100%;max-width:100%;padding:18px 16px}
+  .summary-block{padding:16px;margin-bottom:18px}
+  .summary-block p{overflow-wrap:anywhere}
+  .award-badge{max-width:100%;flex-wrap:wrap}
+
+  .manifest-table,.edu-table{display:block;width:100%;max-width:100%}
+  .manifest-table caption{display:block}
+  .manifest-table thead,.edu-table thead{
+    position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;
+    clip:rect(0,0,0,0);white-space:nowrap;border:0
+  }
+  .manifest-table tbody,.edu-table tbody{display:grid;gap:12px}
+  .manifest-table tbody tr,.edu-table tbody tr{
+    display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);
+    min-width:0;padding:10px;border:1px solid var(--line);border-radius:2px;
+    background:#fff;overflow-wrap:anywhere
+  }
+  .manifest-table tbody tr.active{border-left:3px solid var(--stamp)}
+  .manifest-table td,.edu-table td{
+    display:block;width:auto!important;min-width:0;padding:6px 5px;
+    font-size:.82rem;white-space:normal;overflow-wrap:anywhere
+  }
+  .manifest-table td::before,.edu-table td::before{
+    content:attr(data-label);display:block;margin-bottom:3px;
+    font-family:var(--font-mono);font-size:.64rem;font-weight:400;
+    letter-spacing:.06em;text-transform:uppercase;color:var(--muted)
+  }
+  .manifest-table td:first-child{
+    grid-column:1/-1;text-align:right;padding:0 4px 4px;font-size:.7rem
+  }
+  .manifest-table td:first-child::before{display:inline;content:"Entri ";margin:0 4px 0 0}
+  .manifest-table td:nth-child(2){white-space:normal}
+  .manifest-table td:nth-child(3){grid-column:1/-1;min-width:0}
+  .manifest-table td:nth-child(4){grid-column:1/-1}
+  .manifest-table td:nth-child(5){grid-column:1/-1;line-height:1.5}
+  .manifest-table .role-name{overflow-wrap:anywhere}
+  .stamp{font-size:.58rem;margin-left:4px}
+
+  .edu-table tbody tr{grid-template-columns:minmax(0,1fr)}
+  .edu-table td{display:grid;grid-template-columns:minmax(82px,0.38fr) minmax(0,1fr);gap:8px;align-items:start}
+  .edu-table td::before{margin:0}
+  .skills-grid,.contact-grid{grid-template-columns:minmax(0,1fr)}
+  .manifest-footer{padding:16px;flex-direction:column}
+}
 </style>
 </head>
 <body>
@@ -159,67 +210,67 @@ body{font-family:var(--font-sans);background:var(--paper);color:var(--ink);line-
     </thead>
     <tbody>
       <tr>
-        <td>01</td>
-        <td>2010–2011</td>
-        <td><span class="role-name">Staff Merchandise</span><span class="company">PT. Sipulen</span></td>
-        <td>Retail</td>
-        <td>Retail; Maintenance store (penjualan dan SDM)</td>
+        <td data-label="No">01</td>
+        <td data-label="Periode">2010–2011</td>
+        <td data-label="Peran"><span class="role-name">Staff Merchandise</span><span class="company">PT. Sipulen</span></td>
+        <td data-label="Perusahaan">Retail</td>
+        <td data-label="Rincian Aktivitas">Retail; Maintenance store (penjualan dan SDM)</td>
       </tr>
       <tr>
-        <td>02</td>
-        <td>2011–2015</td>
-        <td><span class="role-name">Marketing Departement</span><span class="company">PT. Metrox Global</span></td>
-        <td>Retail</td>
-        <td>Retail; Maintenance store (penjualan dan SDM)</td>
+        <td data-label="No">02</td>
+        <td data-label="Periode">2011–2015</td>
+        <td data-label="Peran"><span class="role-name">Marketing Departement</span><span class="company">PT. Metrox Global</span></td>
+        <td data-label="Perusahaan">Retail</td>
+        <td data-label="Rincian Aktivitas">Retail; Maintenance store (penjualan dan SDM)</td>
       </tr>
       <tr>
-        <td>03</td>
-        <td>2015–2016</td>
-        <td><span class="role-name">Material Handler</span><span class="company">PT. Teleplan Indonesia</span></td>
-        <td>Receiving</td>
-        <td>Memasok kebutuhan spare part untuk brand HP Service Center Indonesia; Order kebutuhan Service Center kepada vendor; Proses Return Merchandise Authorization (RMA) ke vendor asal</td>
+        <td data-label="No">03</td>
+        <td data-label="Periode">2015–2016</td>
+        <td data-label="Peran"><span class="role-name">Material Handler</span><span class="company">PT. Teleplan Indonesia</span></td>
+        <td data-label="Perusahaan">Receiving</td>
+        <td data-label="Rincian Aktivitas">Memasok kebutuhan spare part untuk brand HP Service Center Indonesia; Order kebutuhan Service Center kepada vendor; Proses Return Merchandise Authorization (RMA) ke vendor asal</td>
       </tr>
       <tr>
-        <td>04</td>
-        <td>2016</td>
-        <td><span class="role-name">Admin Staff</span><span class="company">PT. Sukses Multi Service</span></td>
-        <td>Admin</td>
-        <td>Penerimaan dan pengiriman unit service/produk dari bisnis unit; Koordinasi dengan vendor asuransi</td>
+        <td data-label="No">04</td>
+        <td data-label="Periode">2016</td>
+        <td data-label="Peran"><span class="role-name">Admin Staff</span><span class="company">PT. Sukses Multi Service</span></td>
+        <td data-label="Perusahaan">Admin</td>
+        <td data-label="Rincian Aktivitas">Penerimaan dan pengiriman unit service/produk dari bisnis unit; Koordinasi dengan vendor asuransi</td>
       </tr>
       <tr>
-        <td>05</td>
-        <td>2016–2018</td>
-        <td><span class="role-name">Analyst Credit</span><span class="company">PT. Commerce Finance</span></td>
-        <td>Finance</td>
-        <td>Analisa pengajuan cabang berdasarkan prinsip 5C dan ketentuan standar kredit; Konfirmasi data calon debitur melalui telepon; Menghitung scoring kredit sesuai ketetapan perusahaan; Verifikasi data calon debitur dan input ke sistem</td>
+        <td data-label="No">05</td>
+        <td data-label="Periode">2016–2018</td>
+        <td data-label="Peran"><span class="role-name">Analyst Credit</span><span class="company">PT. Commerce Finance</span></td>
+        <td data-label="Perusahaan">Finance</td>
+        <td data-label="Rincian Aktivitas">Analisa pengajuan cabang berdasarkan prinsip 5C dan ketentuan standar kredit; Konfirmasi data calon debitur melalui telepon; Menghitung scoring kredit sesuai ketetapan perusahaan; Verifikasi data calon debitur dan input ke sistem</td>
       </tr>
       <tr>
-        <td>06</td>
-        <td>2018–2020</td>
-        <td><span class="role-name">IT Programmer</span><span class="company">PT. Mekar Armada Investama</span></td>
-        <td>IT</td>
-        <td>Developer program aplikasi Management Bisnis Unit</td>
+        <td data-label="No">06</td>
+        <td data-label="Periode">2018–2020</td>
+        <td data-label="Peran"><span class="role-name">IT Programmer</span><span class="company">PT. Mekar Armada Investama</span></td>
+        <td data-label="Perusahaan">IT</td>
+        <td data-label="Rincian Aktivitas">Developer program aplikasi Management Bisnis Unit</td>
       </tr>
       <tr>
-        <td>07</td>
-        <td>April 2020 –</td>
-        <td><span class="role-name">Logistics Officer</span><span class="company">PT. Bolttech Device Protection Indonesia</span></td>
-        <td>Logistik</td>
-        <td>Menangani administrasi dan dokumentasi aktivitas logistik; Memantau status pengiriman dan memperbarui data operasional; Berkoordinasi dengan pihak internal maupun eksternal terkait kebutuhan logistic</td>
+        <td data-label="No">07</td>
+        <td data-label="Periode">April 2020 –</td>
+        <td data-label="Peran"><span class="role-name">Logistics Officer</span><span class="company">PT. Bolttech Device Protection Indonesia</span></td>
+        <td data-label="Perusahaan">Logistik</td>
+        <td data-label="Rincian Aktivitas">Menangani administrasi dan dokumentasi aktivitas logistik; Memantau status pengiriman dan memperbarui data operasional; Berkoordinasi dengan pihak internal maupun eksternal terkait kebutuhan logistic</td>
       </tr>
       <tr>
-        <td>08</td>
-        <td>June 2022 –</td>
-        <td><span class="role-name">Logistics Team Leader</span><span class="company">PT. Bolttech Device Protection Indonesia</span></td>
-        <td>Logistik</td>
-        <td>Memimpin pelaksanaan aktivitas logistik harian dan memastikan proses berjalan sesuai kebutuhan operasional; Memantau proses distribusi, pengiriman, dan penyelesaian kendala operasional; Melakukan koordinasi dan pembagian tugas dalam tim logistik</td>
+        <td data-label="No">08</td>
+        <td data-label="Periode">June 2022 –</td>
+        <td data-label="Peran"><span class="role-name">Logistics Team Leader</span><span class="company">PT. Bolttech Device Protection Indonesia</span></td>
+        <td data-label="Perusahaan">Logistik</td>
+        <td data-label="Rincian Aktivitas">Memimpin pelaksanaan aktivitas logistik harian dan memastikan proses berjalan sesuai kebutuhan operasional; Memantau proses distribusi, pengiriman, dan penyelesaian kendala operasional; Melakukan koordinasi dan pembagian tugas dalam tim logistik</td>
       </tr>
       <tr class="active">
-        <td>09</td>
-        <td>April 2026 – Sekarang</td>
-        <td><span class="role-name">Warehouse Operations Team Leader<span class="stamp">Delivered</span></span><span class="company">PT. Bolttech Device Protection Indonesia</span></td>
-        <td>Warehouse</td>
-        <td>Mengawasi aktivitas operasional warehouse, termasuk receiving, penyimpanan, dan pengeluaran barang; Memastikan akurasi inventory, stock opname, serta pembaruan data pada WMS; Mengkoordinasikan tim warehouse dan berkolaborasi dengan tim terkait untuk mendukung pemenuhan kebutuhan operasional</td>
+        <td data-label="No">09</td>
+        <td data-label="Periode">April 2026 – Sekarang</td>
+        <td data-label="Peran"><span class="role-name">Warehouse Operations Team Leader<span class="stamp">Delivered</span></span><span class="company">PT. Bolttech Device Protection Indonesia</span></td>
+        <td data-label="Perusahaan">Warehouse</td>
+        <td data-label="Rincian Aktivitas">Mengawasi aktivitas operasional warehouse, termasuk receiving, penyimpanan, dan pengeluaran barang; Memastikan akurasi inventory, stock opname, serta pembaruan data pada WMS; Mengkoordinasikan tim warehouse dan berkolaborasi dengan tim terkait untuk mendukung pemenuhan kebutuhan operasional</td>
       </tr>
     </tbody>
   </table>
@@ -231,10 +282,10 @@ body{font-family:var(--font-sans);background:var(--paper);color:var(--ink);line-
         <tr><th scope="col">Periode</th><th scope="col">Institusi</th><th scope="col">Konsentrasi</th><th scope="col">Keterangan</th></tr>
       </thead>
       <tbody>
-        <tr><td>2013–2017</td><td>STMIK Swadharma Jakarta</td><td>Jakarta</td><td>S.Kom : S1 Sistem Informasi | IPK: 3.27</td></tr>
-        <tr><td>2007–2010</td><td>SMA Negeri 01 Moga</td><td>Pemalang</td><td>IPS | Nilai: 41.85</td></tr>
-        <tr><td>2004–2007</td><td>SMP Negeri 01 Moga</td><td>Pemalang</td><td>—</td></tr>
-        <tr><td>1998–2004</td><td>MI Muhammadyah Moga</td><td>Pemalang</td><td>—</td></tr>
+        <tr><td data-label="Periode">2013–2017</td><td data-label="Institusi">STMIK Swadharma Jakarta</td><td data-label="Konsentrasi">Jakarta</td><td data-label="Keterangan">S.Kom : S1 Sistem Informasi | IPK: 3.27</td></tr>
+        <tr><td data-label="Periode">2007–2010</td><td data-label="Institusi">SMA Negeri 01 Moga</td><td data-label="Konsentrasi">Pemalang</td><td data-label="Keterangan">IPS | Nilai: 41.85</td></tr>
+        <tr><td data-label="Periode">2004–2007</td><td data-label="Institusi">SMP Negeri 01 Moga</td><td data-label="Konsentrasi">Pemalang</td><td data-label="Keterangan">—</td></tr>
+        <tr><td data-label="Periode">1998–2004</td><td data-label="Institusi">MI Muhammadyah Moga</td><td data-label="Konsentrasi">Pemalang</td><td data-label="Keterangan">—</td></tr>
       </tbody>
     </table>
   </div>
