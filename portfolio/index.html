@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Koko Firmansyah — Manifest Karier</title>
+<meta name="description" content="Manifest karier Koko Firmansyah — Warehouse Operations Team Leader di PT Bolttech. Logistik & operasional warehouse, inventory control, WMS.">
+<meta property="og:title" content="Koko Firmansyah — Manifest Karier">
+<meta property="og:description" content="Logistik & operasional warehouse. 16 tahun pengalaman dari retail hingga warehouse leadership.">
+<meta property="og:type" content="website">
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --paper:#FDFDFB;--ink:#1A1A1A;--muted:#6B6B6B;--line:#E0E0E0;
+  --header:#1E3A5F;--stamp:#C1292E;--accent:#8A8A8A;
+  --font-mono:'Courier New',Courier,monospace;
+  --font-sans:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;
+}
+html{font-size:14px;scroll-behavior:smooth}
+body{font-family:var(--font-sans);background:var(--paper);color:var(--ink);line-height:1.5;min-height:100vh}
+@media(min-width:768px){html{font-size:14px}}
+@media(min-width:1024px){html{font-size:15px}}
+@media(min-width:1440px){html{font-size:16px}}
+
+/* Skip link */
+.skip-link{position:absolute;top:-100%;left:0;background:var(--header);color:#fff;padding:8px 16px;z-index:1000;text-decoration:none;font-size:14px}
+.skip-link:focus{top:0}
+
+/* Header */
+.manifest-header{background:var(--header);color:#fff;padding:24px 32px;border-bottom:3px solid var(--stamp)}
+.manifest-header h1{font-family:var(--font-mono);font-size:clamp(1.4rem,3vw,2rem);letter-spacing:0.05em;text-transform:uppercase}
+.manifest-header .subtitle{font-family:var(--font-mono);font-size:0.85rem;opacity:0.8;margin-top:4px}
+.manifest-meta{display:flex;flex-wrap:wrap;gap:16px;margin-top:12px;font-family:var(--font-mono);font-size:0.75rem;opacity:0.9}
+.manifest-meta span{display:flex;align-items:center;gap:6px}
+
+/* Barcode */
+.barcode{height:40px;background:repeating-linear-gradient(90deg,var(--ink) 0,var(--ink) 2px,transparent 2px,transparent 4px,var(--ink) 4px,var(--ink) 5px,transparent 5px,transparent 8px);margin:16px 32px;opacity:0.6}
+
+/* Main container */
+.container{max-width:1100px;margin:0 auto;padding:24px 32px}
+
+/* Summary block */
+.summary-block{border:1px solid var(--line);padding:20px 24px;margin-bottom:24px;background:#FAFAF8}
+.summary-block h2{font-family:var(--font-mono);font-size:0.8rem;text-transform:uppercase;letter-spacing:0.1em;color:var(--muted);margin-bottom:8px}
+.summary-block p{font-size:0.95rem;line-height:1.6}
+
+/* Manifest table */
+.manifest-table{width:100%;border-collapse:collapse;margin-bottom:32px}
+.manifest-table caption{text-align:left;font-family:var(--font-mono);font-size:0.8rem;text-transform:uppercase;letter-spacing:0.1em;color:var(--muted);padding:8px 0;border-bottom:2px solid var(--ink);margin-bottom:8px}
+.manifest-table thead th{font-family:var(--font-mono);font-size:0.7rem;text-transform:uppercase;letter-spacing:0.08em;color:var(--muted);text-align:left;padding:8px 12px;border-bottom:1px solid var(--ink);background:#F5F5F3}
+.manifest-table tbody tr{border-bottom:1px solid var(--line);transition:background 0.15s}
+.manifest-table tbody tr:hover{background:#F8F7F4}
+.manifest-table tbody tr.active{background:#FFF8F0;border-left:3px solid var(--stamp)}
+.manifest-table td{padding:10px 12px;font-size:0.85rem;vertical-align:top}
+.manifest-table td:first-child{font-family:var(--font-mono);font-size:0.75rem;color:var(--muted);width:60px;text-align:center}
+.manifest-table td:nth-child(2){font-family:var(--font-mono);font-size:0.75rem;color:var(--muted);width:100px;white-space:nowrap}
+.manifest-table td:nth-child(3){font-weight:600;min-width:180px}
+.manifest-table td:nth-child(4){font-size:0.8rem;color:var(--muted);width:160px}
+.manifest-table td:nth-child(5){font-size:0.85rem;line-height:1.5}
+.manifest-table .role-name{display:block}
+.manifest-table .company{font-weight:400;font-size:0.78rem;color:var(--muted);display:block}
+
+/* Stamp */
+.stamp{display:inline-block;border:2px solid var(--stamp);color:var(--stamp);font-family:var(--font-mono);font-size:0.65rem;font-weight:700;padding:2px 8px;transform:rotate(-3deg);letter-spacing:0.1em;text-transform:uppercase;margin-left:8px;vertical-align:middle}
+
+/* Award badge */
+.award-badge{display:inline-flex;align-items:center;gap:8px;background:#FFF8F0;border:1px solid var(--stamp);padding:6px 14px;margin:16px 0;font-family:var(--font-mono);font-size:0.8rem;color:var(--stamp)}
+.award-badge::before{content:"■";font-size:0.6rem}
+
+/* Sections */
+.section{margin-bottom:32px}
+.section h2{font-family:var(--font-mono);font-size:0.8rem;text-transform:uppercase;letter-spacing:0.1em;color:var(--muted);border-bottom:1px solid var(--ink);padding-bottom:6px;margin-bottom:12px}
+
+/* Education table */
+.edu-table{width:100%;border-collapse:collapse;font-size:0.85rem}
+.edu-table th{font-family:var(--font-mono);font-size:0.7rem;text-transform:uppercase;letter-spacing:0.08em;color:var(--muted);text-align:left;padding:6px 10px;border-bottom:1px solid var(--line)}
+.edu-table td{padding:8px 10px;border-bottom:1px solid var(--line)}
+.edu-table td:first-child{font-family:var(--font-mono);font-size:0.75rem;color:var(--muted);width:90px}
+.edu-table td:nth-child(2){font-weight:600}
+.edu-table td:nth-child(3){font-size:0.8rem;color:var(--muted);width:80px}
+.edu-table td:nth-child(4){font-size:0.8rem}
+
+/* Skills */
+.skills-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+@media(max-width:600px){.skills-grid{grid-template-columns:1fr}}
+.skill-group{border:1px solid var(--line);padding:12px 16px}
+.skill-group h3{font-family:var(--font-mono);font-size:0.7rem;text-transform:uppercase;letter-spacing:0.08em;color:var(--muted);margin-bottom:6px}
+.skill-group p{font-size:0.85rem;line-height:1.5}
+
+/* Training */
+.training-item{border:1px solid var(--line);padding:12px 16px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px}
+.training-item .name{font-weight:600;font-size:0.9rem}
+.training-item .meta{font-family:var(--font-mono);font-size:0.75rem;color:var(--muted)}
+
+/* Contact */
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:8px 24px;font-size:0.85rem}
+@media(max-width:600px){.contact-grid{grid-template-columns:1fr}}
+.contact-grid a{color:var(--header);text-decoration:underline}
+.contact-grid .label{font-family:var(--font-mono);font-size:0.7rem;text-transform:uppercase;letter-spacing:0.08em;color:var(--muted);display:block;margin-bottom:2px}
+
+/* Footer */
+.manifest-footer{border-top:2px solid var(--ink);padding:16px 32px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;font-family:var(--font-mono);font-size:0.7rem;color:var(--muted);margin-top:32px}
+
+/* Print */
+@media print{
+  body{background:#fff}
+  .manifest-header{background:#1E3A5F !important;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  .manifest-table tbody tr:hover{background:transparent}
+  .skip-link{display:none}
+  .manifest-footer{border-top:1px solid #ccc}
+}
+
+/* Reduced motion */
+@media(prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .manifest-table tbody tr{transition:none}
+}
+</style>
+</head>
+<body>
+
+<a href="#main" class="skip-link">Lewati ke konten utama</a>
+
+<header class="manifest-header">
+  <h1>Koko Firmansyah</h1>
+  <div class="subtitle">Logistik & Operasional Warehouse</div>
+  <div class="manifest-meta">
+    <span>Kab Bogor, Jawa Barat</span>
+    <span>|</span>
+    <span>085759797772</span>
+    <span>|</span>
+    <span>kokofirmansyah08@gmail.com</span>
+    <span>|</span>
+    <span>linkedin.com/in/koko-firmansyah-3554a4110</span>
+  </div>
+</header>
+
+<div class="barcode" role="img" aria-label="Barcode identifikasi"></div>
+
+<main class="container" id="main">
+
+  <div class="summary-block">
+    <h2>Ringkasan Konsinyen</h2>
+    <p>Profesional berpengalaman di bidang logistik dan operasional warehouse dengan perkembangan karier dari Logistics Officer, Logistics Team Leader, hingga Warehouse Operations Team Leader di PT bolttech. Memiliki keahlian dalam pengelolaan operasional warehouse, inventory control, serta mahir dalam penggunaan Warehouse Management System (WMS) untuk monitoring dan pengelolaan stok. Terbiasa memimpin tim, memastikan kelancaran proses operasional, dan berkoordinasi lintas departemen. Berhasil meraih penghargaan Best Logistics Team Leader pada tahun 2024.</p>
+  </div>
+
+  <div class="award-badge">Best Logistics Team Leader 2024</div>
+
+  <table class="manifest-table" aria-label="Riwayat jabatan">
+    <caption>Riwayat Jabatan — 9 Entri</caption>
+    <thead>
+      <tr>
+        <th scope="col">No</th>
+        <th scope="col">Periode</th>
+        <th scope="col">Peran</th>
+        <th scope="col">Perusahaan</th>
+        <th scope="col">Rincian Aktivitas</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>01</td>
+        <td>2010–2011</td>
+        <td><span class="role-name">Staff Merchandise</span><span class="company">PT. Sipulen</span></td>
+        <td>Retail</td>
+        <td>Retail; Maintenance store (penjualan dan SDM)</td>
+      </tr>
+      <tr>
+        <td>02</td>
+        <td>2011–2015</td>
+        <td><span class="role-name">Marketing Departement</span><span class="company">PT. Metrox Global</span></td>
+        <td>Retail</td>
+        <td>Retail; Maintenance store (penjualan dan SDM)</td>
+      </tr>
+      <tr>
+        <td>03</td>
+        <td>2015–2016</td>
+        <td><span class="role-name">Material Handler</span><span class="company">PT. Teleplan Indonesia</span></td>
+        <td>Receiving</td>
+        <td>Memasok kebutuhan spare part untuk brand HP Service Center Indonesia; Order kebutuhan Service Center kepada vendor; Proses Return Merchandise Authorization (RMA) ke vendor asal</td>
+      </tr>
+      <tr>
+        <td>04</td>
+        <td>2016</td>
+        <td><span class="role-name">Admin Staff</span><span class="company">PT. Sukses Multi Service</span></td>
+        <td>Admin</td>
+        <td>Penerimaan dan pengiriman unit service/produk dari bisnis unit; Koordinasi dengan vendor asuransi</td>
+      </tr>
+      <tr>
+        <td>05</td>
+        <td>2016–2018</td>
+        <td><span class="role-name">Analyst Credit</span><span class="company">PT. Commerce Finance</span></td>
+        <td>Finance</td>
+        <td>Analisa pengajuan cabang berdasarkan prinsip 5C dan ketentuan standar kredit; Konfirmasi data calon debitur melalui telepon; Menghitung scoring kredit sesuai ketetapan perusahaan; Verifikasi data calon debitur dan input ke sistem</td>
+      </tr>
+      <tr>
+        <td>06</td>
+        <td>2018–2020</td>
+        <td><span class="role-name">IT Programmer</span><span class="company">PT. Mekar Armada Investama</span></td>
+        <td>IT</td>
+        <td>Developer program aplikasi Management Bisnis Unit</td>
+      </tr>
+      <tr>
+        <td>07</td>
+        <td>April 2020 –</td>
+        <td><span class="role-name">Logistics Officer</span><span class="company">PT. Bolttech Device Protection Indonesia</span></td>
+        <td>Logistik</td>
+        <td>Menangani administrasi dan dokumentasi aktivitas logistik; Memantau status pengiriman dan memperbarui data operasional; Berkoordinasi dengan pihak internal maupun eksternal terkait kebutuhan logistic</td>
+      </tr>
+      <tr>
+        <td>08</td>
+        <td>June 2022 –</td>
+        <td><span class="role-name">Logistics Team Leader</span><span class="company">PT. Bolttech Device Protection Indonesia</span></td>
+        <td>Logistik</td>
+        <td>Memimpin pelaksanaan aktivitas logistik harian dan memastikan proses berjalan sesuai kebutuhan operasional; Memantau proses distribusi, pengiriman, dan penyelesaian kendala operasional; Melakukan koordinasi dan pembagian tugas dalam tim logistik</td>
+      </tr>
+      <tr class="active">
+        <td>09</td>
+        <td>April 2026 – Sekarang</td>
+        <td><span class="role-name">Warehouse Operations Team Leader<span class="stamp">Delivered</span></span><span class="company">PT. Bolttech Device Protection Indonesia</span></td>
+        <td>Warehouse</td>
+        <td>Mengawasi aktivitas operasional warehouse, termasuk receiving, penyimpanan, dan pengeluaran barang; Memastikan akurasi inventory, stock opname, serta pembaruan data pada WMS; Mengkoordinasikan tim warehouse dan berkolaborasi dengan tim terkait untuk mendukung pemenuhan kebutuhan operasional</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <div class="section">
+    <h2>Pendidikan</h2>
+    <table class="edu-table" aria-label="Riwayat pendidikan">
+      <thead>
+        <tr><th scope="col">Periode</th><th scope="col">Institusi</th><th scope="col">Konsentrasi</th><th scope="col">Keterangan</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>2013–2017</td><td>STMIK Swadharma Jakarta</td><td>Jakarta</td><td>S.Kom : S1 Sistem Informasi | IPK: 3.27</td></tr>
+        <tr><td>2007–2010</td><td>SMA Negeri 01 Moga</td><td>Pemalang</td><td>IPS | Nilai: 41.85</td></tr>
+        <tr><td>2004–2007</td><td>SMP Negeri 01 Moga</td><td>Pemalang</td><td>—</td></tr>
+        <tr><td>1998–2004</td><td>MI Muhammadyah Moga</td><td>Pemalang</td><td>—</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="section">
+    <h2>Keahlian</h2>
+    <div class="skills-grid">
+      <div class="skill-group">
+        <h3>Hard Skills</h3>
+        <p>Warehouse Operations, Inventory Control, Stock Opname, Team Coordination, Logistic Solutions</p>
+      </div>
+      <div class="skill-group">
+        <h3>Software & Tools</h3>
+        <p>Microsoft Office, WMS System</p>
+      </div>
+      <div class="skill-group">
+        <h3>Bahasa</h3>
+        <p>Bahasa Indonesia (Aktif), Bahasa Inggris</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="section">
+    <h2>Sertifikasi & Pelatihan</h2>
+    <div class="training-item">
+      <span class="name">People Manager Training</span>
+      <span class="meta">November - Desember 2026 – Humani Santika</span>
+    </div>
+  </div>
+
+  <div class="section">
+    <h2>Kontak</h2>
+    <div class="contact-grid">
+      <div><span class="label">Domisili</span>Kab Bogor, Jawa Barat</div>
+      <div><span class="label">Telepon</span><a href="tel:085759797772">085759797772</a></div>
+      <div><span class="label">Email</span><a href="mailto:kokofirmansyah08@gmail.com">kokofirmansyah08@gmail.com</a></div>
+      <div><span class="label">LinkedIn</span><a href="https://www.linkedin.com/in/koko-firmansyah-3554a4110" target="_blank" rel="noopener">linkedin.com/in/koko-firmansyah-3554a4110</a></div>
+    </div>
+  </div>
+
+</main>
+
+<footer class="manifest-footer">
+  <span>KOKO FIRMANSYAH</span>
+  <span>Disusun dari data CV · Kab Bogor, Jawa Barat</span>
+  <span>Kembali ke atas ↑</span>
+</footer>
+
+<script>
+// Smooth scroll to top
+document.querySelector('.manifest-footer a, .manifest-footer span:last-child')?.addEventListener('click', function(e) {
+  e.preventDefault();
+  window.scrollTo({ top: 0, behavior: 'smooth' });
+});
+
+// Mark active row on scroll
+const activeRow = document.querySelector('.manifest-table tbody tr.active');
+if (activeRow) {
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.style.boxShadow = '0 0 0 2px var(--stamp)';
+      } else {
+        entry.target.style.boxShadow = 'none';
+      }
+    });
+  }, { threshold: 0.5 });
+  observer.observe(activeRow);
+}
+</script>
+
+</body>
+</html>
